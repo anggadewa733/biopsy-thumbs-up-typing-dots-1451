@@ -30,6 +30,7 @@ def main() -> None:
     line = write_entry(output_path)
     assert 1 <= len(line) <= 140, f"entry must be 1-140 chars, got {len(line)}"
     assert "\n" not in line, "entry must be one line"
+    assert "biopsy is Tuesday" in line, "the stakes anchor must stay"
     assert "my brother typed" in line, "the named relationship must stay"
     assert "thumbs-up" in line, "the anticlimax must stay"
     assert line.endswith("plastic plant."), "entry must end on the plant image"
